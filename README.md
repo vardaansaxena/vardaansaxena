@@ -1,4 +1,11 @@
-## Hi there 👋
+ Hi, I'm Vardaan Saxena 
+
+ B.Tech Computer Science core student at VIT Bhopal University  
+ First Year (2025–2029)  
+
+ Interested in Artificial Intelligence, Machine Learning, and Finance  
+
+ I aim to learn programming, build real-world projects, and improve my problem-solving skills.
 
 <!--
 **vardaansaxena/vardaansaxena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
