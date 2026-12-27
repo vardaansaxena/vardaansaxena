@@ -3,7 +3,7 @@
  B.Tech Computer Science core student at VIT Bhopal University  
  First Year (2025–2029)  
 
- Interested in Artificial Intelligence, Machine Learning, and Finance  
+ Interested in Artificial Intelligence, Machine Learning, and Cybersecurity 
 
  I aim to learn programming, build real-world projects, and improve my problem-solving skills.
 
